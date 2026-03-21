@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formas De Pagamento</title>
+</head>
+<body>
+  <script>
+  const preco = Number(prompt("Preço(R$): ")
+  .replace(",",".")
+  .replace("R$",","));
+
+  const avista = preco * 0.9;
+  const parcelado = preco / 3;
+
+  alert(`Forma de pagamento:
+À vista R$: ${avista.toFixed(2).replace(".", ",")}
+3x de R$: ${parcelado.toFixed(2).replace(".", ",")}`
+)
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria</title>
+</head>
+<body>
+    <script>
+        const valor = Number(prompt("Insira o valor da pizza").replace(",","."));
+        const valorDiv = valor/prompt("Quantas pessoas vão pagar?")
+        alert(`O valor que cada um deve pagar é de
+R$${valorDiv.toFixed(2).replace(".",",")}`)
+    </script>
+</body>
+</html>
